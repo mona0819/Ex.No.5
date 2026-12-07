@@ -8,228 +8,367 @@
 
 ## Date: 07.12.2026
 
+# Aim:To compare different prompting techniques and evaluate their effectiveness in solving real-world engineering problems by using a problem selected from a student's 3rd-year or final-year project work. 
+
+### AI Tools Required: 
+
+# EXPERIMENT OVERVIEW
+
+In this experiment, each student/team selects a genuine problem from their ongoing or completed 3rd-year or final-year engineering project.
+The same engineering problem is given to an AI system using different prompting techniques. Students then compare the responses based on relevance, accuracy, completeness, clarity, feasibility and usefulness.
+The purpose is not simply to obtain an AI-generated answer. Students must analyse how changing the prompting technique changes the quality of the solution.
+
+EXPERIMENT PROCEDURE
+Step 1 – Select the Engineering Problem
+Choose one genuine problem from the student's 3rd-year or final-year project.
+Step 2 – Write the Base Prompt
+Write a simple prompt describing the engineering problem without using advanced prompting techniques.
+Step 3 – Apply Different Prompting Techniques
+Rewrite the same problem using at least four different prompting techniques.
+For example:
+Technique 1 – Straightforward Prompt
+Suggest a method to detect crop diseases using computer vision.structure.
+Run Experiments with ChatGPT:
+Input the naïve prompt for each scenario and record the generated response.
+Then input the corresponding basic prompt and capture that response.
+Repeat this process for all selected scenarios to gather a full set of results.
+Evaluate Responses : 
+	Compare how ChatGPT performs when given naïve versus basic prompts and analyze the output based on Quality,Accuracy and Depth. Also analyse does ChatGPT consistently provide better results with basic prompts? Are there scenarios where naïve prompts work equally well?
+Deliverables:
+A table comparing ChatGPT's responses to naïve and basic prompts across all scenarios.
+Analysis of how prompt clarity impacts the quality, accuracy, and depth of ChatGPT’s outputs.
+Summary of findings with insights on how to structure prompts for optimal results when using ChatGPT.
+
+#**STUDENT SUBMISSION FORMAT**
+Each student/team should submit:
+Project title and problem statement
+Selected engineering scenario
+Base prompt
+Minimum four improved prompts using different techniques
+AI-generated outputs
+Comparison/evaluation table
+Analysis and observations
+Final selected prompting technique
+Refined/final prompt
+Engineering validation
+
 ## 1. Aim
 
 To compare different prompting techniques and evaluate their effectiveness in solving real-world engineering problems by using a problem selected from a student's 3rd-year or final-year project work.
 
-## 2. Procedure
+## 2. Objective
 
-1. Select an engineering problem from a mini project or final-year project.
-2. Identify the main problem and define the project objectives.
-3. Use a prompt to perform requirement analysis and identify hardware and software requirements.
-4. Generate the system architecture using an appropriate prompt.
-5. Develop an algorithm to solve the identified problem.
-6. Generate a flowchart to represent the system workflow.
-7. Use a prompt to generate Python code based on the designed algorithm.
-8. Test the generated code using different test cases.
-9. Generate project documentation using a final prompt.
-10. Evaluate the generated outputs and understand how prompt chaining connects multiple tasks.
+1. To understand and implement different prompting techniques.
+2. To generate AI-based solutions for a selected engineering problem.
+3. To compare AI-generated responses using different prompting techniques.
+4. To evaluate responses based on relevance, accuracy, completeness, clarity, feasibility, and usefulness.
+5. To identify the most effective prompting technique for solving engineering problems.
 
-## 3. Selected Project
+## 3. Experiment Overview
 
-**AI-Based Smart Traffic Management System**
+In this experiment, an engineering problem is selected from a mini project or final-year project. The same problem is given to different AI systems using various prompting techniques. The generated responses are compared based on their quality, accuracy, completeness, and usefulness.
 
-## 4. Prompt Chain Implementation
+The experiment helps students understand how changing the prompt structure influences the quality of AI-generated solutions.
 
-### Step 1: Problem Identification
+## 4. Selected Project
 
-**Prompt:**
+**Project Title:** AI-Based Smart Traffic Management System
 
-```text
-Identify the major problems in traditional traffic
-management systems and explain how an AI-based
-smart traffic management system can solve them.
-```
+### Problem Statement
 
-**Output:**
+Traditional traffic management systems use fixed-time traffic signals, which can cause traffic congestion and unnecessary waiting time. The proposed AI-based system uses cameras and artificial intelligence to detect vehicle density and automatically adjust traffic signal timings to improve traffic flow.
 
-Traditional traffic systems face problems such as traffic congestion, signal delays, and inefficient vehicle management. An AI-based system can use cameras and sensors to monitor traffic and adjust signal timings automatically.
+## 5. Selected Engineering Scenario
 
-### Step 2: Requirement Analysis
+**Scenario:** Vehicle Detection and Traffic Density Analysis
+
+The system identifies the number of vehicles on a road and classifies traffic density as Low, Medium, or High. Based on the traffic density, the system can suggest appropriate signal timing.
+
+## 6. Base Prompt (Naïve Prompt)
 
 **Prompt:**
 
 ```text
-Act as a system analyst. Analyze the requirements
-for an AI-based smart traffic management system.
-
-List the hardware and software requirements.
+Explain how an AI-based smart traffic management
+system works.
 ```
 
-**Output:**
+**ChatGPT Output:**
 
-- Hardware: Cameras, sensors, computer, traffic lights.
-- Software: Python, OpenCV, Machine Learning.
-- Functional Requirement: Vehicle detection and automatic signal control.
-- Non-functional Requirement: Accuracy, reliability, and fast response.
+An AI-based smart traffic management system uses cameras and sensors to monitor vehicles on roads. It detects traffic density and adjusts signal timings to reduce congestion.
 
-### Step 3: System Architecture
+**Claude Output:**
+
+An AI-based smart traffic management system uses artificial intelligence, cameras, and sensors to monitor traffic conditions. It identifies vehicles, analyses traffic density, and helps control traffic signals dynamically. This system can reduce waiting time and improve road traffic flow.
+
+## 7. Improved Prompts Using Different Prompting Techniques
+
+### Technique 1: Zero-shot Prompting
 
 **Prompt:**
 
 ```text
-Design the system architecture for an AI-based
-smart traffic management system.
+Explain how an AI-based smart traffic management
+system detects vehicles and controls traffic signals.
 
-Include input devices, processing unit,
-AI model, and output devices.
+Describe its working process without providing examples.
 ```
 
-**Output:**
+**ChatGPT Output:**
 
-```text
-Traffic Cameras and Sensors
-          |
-          v
-    Processing Unit
-          |
-          v
-     Image Processing
-          |
-          v
-  AI Model for Vehicle Detection
-          |
-          v
-  Traffic Density Analysis
-          |
-          v
- Automatic Traffic Signal Control
-```
+The system captures road images using cameras, detects vehicles using an AI model, calculates traffic density, and adjusts traffic signal timings automatically.
 
-### Step 4: Algorithm Design
+**Claude Output:**
+
+An AI-based smart traffic management system collects traffic information through cameras and sensors. Computer vision techniques identify vehicles, while the system calculates traffic density. Based on the detected traffic conditions, signal timings are adjusted to improve traffic movement.
+
+### Technique 2: Few-shot Prompting
 
 **Prompt:**
 
 ```text
-Develop an algorithm for an AI-based smart
-traffic management system.
+Example 1:
+Vehicle Count: 5
+Traffic Density: Low
 
-Consider vehicle detection, traffic density
-calculation, and signal timing.
+Example 2:
+Vehicle Count: 15
+Traffic Density: Medium
+
+Example 3:
+Vehicle Count: 25
+Traffic Density: High
+
+Now classify the following vehicle counts:
+
+Vehicle Count: 20
+Vehicle Count: 8
+Vehicle Count: 30
+
+Provide the traffic density for each.
 ```
 
-**Output:**
+**ChatGPT Output:**
 
-1. Start the system.
-2. Capture traffic images using cameras.
-3. Detect vehicles using an AI model.
-4. Calculate traffic density.
-5. Assign signal priority based on traffic density.
-6. Adjust traffic signal timing.
-7. Repeat the process continuously.
-8. Stop.
+| Vehicle Count | Traffic Density |
+|---|---|
+| 20 | High |
+| 8 | Low |
+| 30 | High |
 
-### Step 5: Flowchart
+**Claude Output:**
+
+| Vehicle Count | Traffic Density |
+|---|---|
+| 20 | High |
+| 8 | Low |
+| 30 | High |
+
+### Technique 3: Persona Pattern
 
 **Prompt:**
 
 ```text
-Create a flowchart for an AI-based smart
-traffic management system.
+Act as an experienced AI engineer.
 
-Include vehicle detection, traffic density
-calculation, and automatic signal control.
+Design an AI-based smart traffic management system
+that detects vehicles and controls traffic signals.
+
+Explain the required components, technologies,
+and working process.
 ```
 
-**Output:**
+**ChatGPT Output:**
 
-```text
-       START
-          |
-          v
- Capture Traffic Images
-          |
-          v
-   Detect Vehicles
-          |
-          v
-Calculate Traffic Density
-          |
-          v
- Adjust Signal Timing
-          |
-          v
-   Repeat Process
-```
+An AI engineer would recommend using cameras, Python, OpenCV, a vehicle detection model, and a microcontroller. The system captures traffic images, detects vehicles, calculates density, and controls traffic signals based on traffic conditions.
 
-### Step 6: Python Code
+**Claude Output:**
+
+As an AI engineer, I recommend a system consisting of traffic cameras, image-processing software, a vehicle detection model, and a traffic signal controller. The camera captures real-time images, the AI model identifies vehicles, and the processing unit estimates traffic density. The controller then adjusts signal timings based on traffic demand. Technologies such as Python, OpenCV, and YOLO can be considered for implementation.
+
+### Technique 4: Chain of Thought Prompting
 
 **Prompt:**
 
 ```text
-Write a simple Python program to classify traffic
-density based on the number of detected vehicles.
+Analyze the following traffic situation step by step.
 
-If vehicles are greater than 20, classify as High.
-If vehicles are between 10 and 20, classify as Medium.
-Otherwise, classify as Low.
+Vehicle Count at Junction A: 35
+Vehicle Count at Junction B: 10
+
+Determine which junction should receive higher
+traffic priority.
+
+Explain the factors considered and provide
+the final recommendation.
 ```
 
-**Output:**
+**ChatGPT Output:**
 
-```python
-vehicles = int(input("Enter vehicle count: "))
+1. Junction A has 35 vehicles.
+2. Junction B has 10 vehicles.
+3. Junction A has higher traffic density.
+4. Junction A should receive higher priority.
 
-if vehicles > 20:
-    print("Traffic Density: High")
-elif vehicles >= 10:
-    print("Traffic Density: Medium")
-else:
-    print("Traffic Density: Low")
-```
+Final Recommendation: Give higher signal priority to Junction A.
 
-### Step 7: Testing
+**Claude Output:**
+
+The vehicle count at Junction A is significantly higher than at Junction B. This indicates that Junction A may experience greater congestion and longer waiting times. Therefore, Junction A should receive higher priority.
+
+However, signal allocation should also consider queue length, waiting time, pedestrian crossings, emergency vehicles, and minimum and maximum signal durations.
+
+### Technique 5: Graph Prompting
 
 **Prompt:**
 
 ```text
-Test the traffic density classification program
-using different vehicle counts.
+Represent an AI-based smart traffic management
+system as a directed graph.
 
-Provide test cases and expected outputs.
+Include the following nodes:
+Traffic Camera, Image Processing, AI Model,
+Traffic Density Analysis, Signal Controller,
+Traffic Signal.
+
+Show the connections between all components.
 ```
 
-**Output:**
-
-| Test Case | Vehicle Count | Expected Output |
-|---|---:|---|
-| 1 | 25 | High |
-| 2 | 15 | Medium |
-| 3 | 5 | Low |
-| 4 | 20 | Medium |
-| 5 | 0 | Low |
-
-### Step 8: Documentation
-
-**Prompt:**
+**ChatGPT Output:**
 
 ```text
-Prepare project documentation for an AI-based
-smart traffic management system.
-
-Include introduction, objectives, requirements,
-system architecture, algorithm, implementation,
-testing, and conclusion.
+Traffic Camera
+      |
+      v
+Image Processing
+      |
+      v
+    AI Model
+      |
+      v
+Traffic Density Analysis
+      |
+      v
+Signal Controller
+      |
+      v
+ Traffic Signal
 ```
 
-**Output:**
+**Claude Output:**
 
-The AI-based Smart Traffic Management System is designed to reduce traffic congestion using artificial intelligence. It detects vehicles, calculates traffic density, and adjusts traffic signals automatically. The system aims to improve traffic flow and reduce waiting time.
+The system can be represented as a directed workflow:
 
-## 5. Prompt Chaining Sequence
+- Traffic Camera -> Image Processing
+- Image Processing -> AI Model
+- AI Model -> Traffic Density Analysis
+- Traffic Density Analysis -> Signal Controller
+- Signal Controller -> Traffic Signal
 
-| Step | Development Stage | Purpose |
+The graph represents how traffic information moves from image collection to automatic signal control.
+
+## 8. Comparative Evaluation Table
+
+| Prompting Technique | ChatGPT Output | Claude Output |
 |---|---|---|
-| 1 | Problem Identification | Identify the engineering problem |
-| 2 | Requirement Analysis | Identify hardware and software requirements |
-| 3 | System Architecture | Design the system structure |
-| 4 | Algorithm Design | Develop the step-by-step procedure |
-| 5 | Flowchart | Represent the workflow visually |
-| 6 | Python Code | Generate the program |
-| 7 | Testing | Verify the program using test cases |
-| 8 | Documentation | Prepare project documentation |
+| Base Prompt | Short and simple explanation | Longer and more descriptive explanation |
+| Zero-shot | Concise working process | Detailed working process |
+| Few-shot | Table-based classification | Table-based classification |
+| Persona Pattern | Short expert-based explanation | Detailed expert-based explanation |
+| Chain of Thought | Brief step-by-step explanation | Detailed explanation with additional factors |
+| Graph Prompting | Used visual/structured representation | Explained connections using text without an image |
 
-## 6. Result
+## 9. Overall AI Tool Comparison
 
-The AI-based Smart Traffic Management System was developed conceptually using multiple chained prompts. The experiment demonstrated how prompt chaining connects different development stages, from problem identification to testing and documentation, to solve an engineering problem systematically.
+| Evaluation Criteria | ChatGPT | Claude |
+|---|---|---|
+| Response Length | Short and concise | Long and detailed |
+| Explanation | Simple and direct | Elaborate and descriptive |
+| Visual Representation | Used images in some outputs | Mostly text-based outputs |
+| Formatting | Structured and easy to read | Detailed and descriptive |
+| Reasoning | Brief explanations | More detailed explanations |
+| Readability | Easy to understand | Informative and descriptive |
 
+## 10. Evaluation Based on Quality
+
+| Evaluation Criteria | ChatGPT (5) | Claude (5) |
+|---|---:|---:|
+| Relevance | 5 | 5 |
+| Accuracy | 4 | 4 |
+| Completeness | 4 | 5 |
+| Clarity | 5 | 4 |
+| Feasibility | 4 | 5 |
+| Usefulness | 4 | 5 |
+| **Total** | **26/30** | **28/30** |
+
+## 11. Analysis and Observations
+
+1. The base prompt generated a general explanation of the smart traffic management system.
+2. Zero-shot prompting provided a direct solution without requiring examples.
+3. Few-shot prompting generated structured outputs based on the given examples.
+4. Persona prompting generated responses from an AI engineer's perspective.
+5. Chain of Thought prompting provided step-by-step problem analysis.
+6. Graph prompting represented the system workflow through connected components.
+7. ChatGPT generally produced shorter and more concise responses.
+8. Claude generally produced longer and more detailed text-based responses.
+9. Improved prompts helped generate more relevant and structured answers compared to the base prompt.
+
+## 12. Final Selected Prompting Technique
+
+**Selected Technique: Chain of Thought Prompting**
+
+Chain of Thought prompting was selected because it helps analyse traffic conditions systematically and provides a logical explanation for traffic signal priority decisions.
+
+## 13. Refined / Final Prompt
+
+```text
+Act as an experienced AI traffic management engineer.
+
+Design an AI-based smart traffic management system
+that detects vehicles and controls traffic signals
+based on traffic density.
+
+Consider the following requirements:
+
+1. Capture real-time traffic images using cameras.
+2. Detect vehicles using computer vision.
+3. Calculate traffic density at each junction.
+4. Prioritize junctions based on traffic conditions.
+5. Suggest suitable traffic signal timings.
+
+Provide the system architecture, algorithm,
+flowchart description, and a basic Python
+implementation.
+
+Also explain the testing procedure and
+practical limitations of the proposed system.
+```
+
+## 14. Engineering Validation
+
+The generated solutions can be validated using the following methods:
+
+1. Verify whether the proposed system can identify vehicles correctly.
+2. Check whether traffic density classification is accurate.
+3. Test the algorithm using different vehicle counts.
+4. Verify whether signal priority decisions are reasonable.
+5. Check the feasibility of the suggested hardware and software components.
+6. Identify limitations such as poor lighting, camera errors, and overlapping vehicles.
+
+**Sample Test Cases:**
+
+| Test Case | Vehicle Count | Expected Density |
+|---|---:|---|
+| 1 | 5 | Low |
+| 2 | 15 | Medium |
+| 3 | 25 | High |
+| 4 | 8 | Low |
+| 5 | 30 | High |
+
+## 15. Result
+
+Different prompting techniques were implemented using the AI-based Smart Traffic Management System as the engineering case study. ChatGPT and Claude responses were compared based on relevance, accuracy, completeness, clarity, feasibility, and usefulness.
+
+The experiment demonstrated that improved prompt structures produce more focused and informative responses than basic prompts. Chain of Thought prompting was selected as the most suitable technique for analysing traffic conditions and generating systematic engineering solutions.
+
+The prompt for the above said problem executed successfully
